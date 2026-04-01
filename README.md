@@ -101,6 +101,8 @@ Worker (Analytics Processing)
 
 ## 📦 Project Structure
 
+```js
+
 flagforge-platform/
 │
 ├── backend/
@@ -110,6 +112,8 @@ flagforge-platform/
 ├── .env
 ├── docker-compose.yml
 ├── README.md
+
+```
 
 
 ---
